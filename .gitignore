@@ -2,3 +2,8 @@
 .vercel
 .env
 *.log
+
+# JetBrains IDE: personal workspace state (changes on every use)
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
